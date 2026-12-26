@@ -68,3 +68,12 @@ function createHeart() {
 
 // Hati muncul terus-menerus
 setInterval(createHeart, 600);
+yesButton.addEventListener("click", function () {
+  const nomorWA = "6285814712056";
+  const pesan = "aku mau jadi milikmu selamanya";
+  const urlWA = `https://wa.me/${nomorWA}?text=${encodeURIComponent(pesan)}`;
+
+  window.location.href = urlWA;
+});
+
+
