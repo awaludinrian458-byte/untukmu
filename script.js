@@ -30,21 +30,12 @@ noButton.addEventListener("touchstart", function(event) {
 noButton.addEventListener("click", moveButton);
 
 // Ketika tombol MAU diklik
-yesButton.addEventListener("click", function() {
+yesButton.addEventListener("click", function () {
+  const nomorWA = "6285814712056";
+  const pesan = "aku mau jadi milikmu selamanya";
+  const urlWA = `https://wa.me/${nomorWA}?text=${encodeURIComponent(pesan)}`;
 
-    document.querySelector(".buttons").style.display = "none";
-
-    document.querySelector("h1").innerHTML = "KAMU MILIKKU! ❤️";
-
-    document.querySelector(".container > p").style.display = "none";
-
-    result.style.display = "block";
-
-    // Animasi hati tambahan
-    for (let i = 0; i < 30; i++) {
-        createHeart();
-    }
-
+  window.location.href = urlWA;
 });
 
 // Membuat animasi hati
